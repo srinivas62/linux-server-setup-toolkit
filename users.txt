@@ -1,0 +1,8 @@
+# Sample users for linux-server-setup-toolkit
+# Format: username:group  (one user per line, no spaces)
+# These are SAMPLE users for a lab / portfolio server only.
+# Edit this file to add your own team members before running 01_create_users.sh
+# Lines starting with # and blank lines are ignored.
+devops:devops
+srinivas:devops
+deploy:deploy

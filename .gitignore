@@ -1,0 +1,6 @@
+# Ignore generated logs — they are created when the scripts run.
+logs/
+*.log
+# Ignore local test copies / editor files.
+*.swp
+.DS_Store
